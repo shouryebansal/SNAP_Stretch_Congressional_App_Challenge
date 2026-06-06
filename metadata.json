@@ -1,0 +1,6 @@
+{
+  "name": "SNAP Stretch",
+  "description": "Helps food-insecure families in Charlotte, NC maximize SNAP/EBT benefits with SNAP Double Bucks market locations, automatic meal plan generators, and ZIP code emergency food resource finders.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
